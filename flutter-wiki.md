@@ -11,3 +11,9 @@ Xcode's output:
 
 Could not build the precompiled application for the device.
 ```
+
+## `module not found` 문제
+ios/Podfile.lock 제거, .flutter-plugins-dependencies 제거, flutter clean 후 빌드
+```
+fatal error: module 'cloud_firestore' not found
+```

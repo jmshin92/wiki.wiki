@@ -1,8 +1,11 @@
 ## Setup Environment
+2.1.0 release로 빌드
 ```sh
-mkdir workspace/storm/starter
-cd workspace/storm/starter
-curl -X GET "https://raw.githubusercontent.com/apache/storm/v2.1.0/examples/storm-starter/pom.xml" > pom.xml
+mkdir workspace/storm
+cd workspace/storm
+git clone git://github.com/apache/storm.git && cd storm/examples/storm-starter
+cd storm-starter
+git checkout v2.1.0
 mvn clean install -DskipTests=true
 ```
 
